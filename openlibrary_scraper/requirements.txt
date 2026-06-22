@@ -1,0 +1,30 @@
+# HTTP Requests
+requests>=2.32.0
+
+# HTML Parsing
+beautifulsoup4>=4.13.0
+lxml>=6.0.0
+
+# Data Handling
+pandas>=2.3.0
+openpyxl>=3.1.0
+
+# Web Crawling
+scrapy>=2.13.0
+
+# Browser Automation
+selenium>=4.34.0
+playwright>=1.54.0
+
+# OCR
+pytesseract>=0.3.13
+paddleocr>=3.1.0
+paddlepaddle>=3.1.0
+
+# Image Processing
+Pillow>=11.3.0
+
+# Optional: WebDriver Management
+webdriver-manager>=4.0.2
+
+
